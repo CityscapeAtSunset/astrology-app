@@ -42,7 +42,7 @@ A comprehensive astrology application featuring accurate birth chart calculation
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/astrology-app.git
+   git clone https://github.com/CityscapeAtSunset/astrology-app.git
    cd astrology-app
    ```
 
@@ -433,13 +433,13 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 ## 📞 Support
 
 - **Documentation**: [https://docs.astrologyapp.com](https://docs.astrologyapp.com)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/astrology-app/issues)
+- **Issues**: [GitHub Issues](https://github.com/CityscapeAtSunset/astrology-app/issues)
 - **Email**: support@astrologyapp.com
 - **Discord**: [Join our community](https://discord.gg/astrologyapp)
 
 ## 🌟 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/astrology-app&type=Date)](https://star-history.com/#yourusername/astrology-app&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=CityscapeAtSunset/astrology-app&type=Date)](https://star-history.com/#CityscapeAtSunset/astrology-app&Date)
 
 ---
 
