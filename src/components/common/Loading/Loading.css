@@ -1,0 +1,272 @@
+/* Loading component styles for the Astrology App */
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-md);
+}
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(var(--ion-background-color-rgb), 0.8);
+  z-index: var(--z-index-modal);
+}
+
+.loading-translucent {
+  background-color: rgba(var(--ion-background-color-rgb), 0.6);
+}
+
+/* Size variants */
+.loading-sm {
+  --spinner-size: 1rem;
+  --dot-size: 0.25rem;
+  --pulse-size: 1rem;
+  --cosmic-size: 2rem;
+}
+
+.loading-md {
+  --spinner-size: 1.5rem;
+  --dot-size: 0.5rem;
+  --pulse-size: 1.5rem;
+  --cosmic-size: 3rem;
+}
+
+.loading-lg {
+  --spinner-size: 2rem;
+  --dot-size: 0.75rem;
+  --pulse-size: 2rem;
+  --cosmic-size: 4rem;
+}
+
+/* Spinner styles */
+.loading-spinner-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-spinner {
+  width: var(--spinner-size);
+  height: var(--spinner-size);
+  color: var(--ion-color-primary);
+}
+
+/* Dots styles */
+.loading-dots {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.loading-dot {
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: 50%;
+  background-color: var(--ion-color-primary);
+}
+
+/* Pulse styles */
+.loading-pulse {
+  width: var(--pulse-size);
+  height: var(--pulse-size);
+  border-radius: 50%;
+  background-color: var(--ion-color-primary);
+}
+
+/* Cosmic loading animation */
+.loading-cosmic {
+  position: relative;
+  width: var(--cosmic-size);
+  height: var(--cosmic-size);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cosmic-orbit {
+  position: absolute;
+  border: 1px solid rgba(var(--ion-color-primary-rgb), 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cosmic-orbit-1 {
+  width: 60%;
+  height: 60%;
+}
+
+.cosmic-orbit-2 {
+  width: 80%;
+  height: 80%;
+}
+
+.cosmic-orbit-3 {
+  width: 100%;
+  height: 100%;
+}
+
+.cosmic-planet {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.cosmic-planet-1 {
+  width: 0.25rem;
+  height: 0.25rem;
+  background-color: var(--ion-color-primary);
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.cosmic-planet-2 {
+  width: 0.375rem;
+  height: 0.375rem;
+  background-color: var(--ion-color-secondary);
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.cosmic-planet-3 {
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: var(--ion-color-tertiary);
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.cosmic-sun {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--ion-color-warning) 0%, var(--ion-color-primary) 100%);
+  box-shadow: 0 0 1rem rgba(var(--ion-color-warning-rgb), 0.5);
+}
+
+/* Loading text */
+.loading-text {
+  font-size: var(--font-size-sm);
+  color: var(--ion-text-color);
+  text-align: center;
+  margin-top: var(--spacing-sm);
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .loading-overlay {
+    background-color: rgba(var(--ion-background-color-rgb), 0.9);
+  }
+  
+  .loading-translucent {
+    background-color: rgba(var(--ion-background-color-rgb), 0.7);
+  }
+}
+
+/* Animation variants for different themes */
+.mystical-theme .loading-spinner {
+  color: var(--theme-tertiary);
+}
+
+.mystical-theme .loading-dot {
+  background-color: var(--theme-tertiary);
+}
+
+.mystical-theme .loading-pulse {
+  background-color: var(--theme-tertiary);
+}
+
+.mystical-theme .cosmic-planet-1 {
+  background-color: var(--theme-accent);
+}
+
+.mystical-theme .cosmic-planet-2 {
+  background-color: var(--theme-secondary);
+}
+
+.mystical-theme .cosmic-planet-3 {
+  background-color: var(--theme-tertiary);
+}
+
+.mystical-theme .cosmic-sun {
+  background: radial-gradient(circle, var(--theme-accent) 0%, var(--theme-tertiary) 100%);
+  box-shadow: 0 0 1rem rgba(var(--theme-accent-rgb), 0.5);
+}
+
+.mystical-theme .cosmic-orbit {
+  border-color: rgba(var(--theme-tertiary-rgb), 0.3);
+}
+
+.celestial-theme .loading-spinner {
+  color: var(--theme-tertiary);
+}
+
+.celestial-theme .loading-dot {
+  background-color: var(--theme-tertiary);
+}
+
+.celestial-theme .loading-pulse {
+  background-color: var(--theme-tertiary);
+}
+
+.celestial-theme .cosmic-planet-1 {
+  background-color: var(--theme-accent);
+}
+
+.celestial-theme .cosmic-planet-2 {
+  background-color: var(--theme-secondary);
+}
+
+.celestial-theme .cosmic-planet-3 {
+  background-color: var(--theme-tertiary);
+}
+
+.celestial-theme .cosmic-sun {
+  background: radial-gradient(circle, var(--theme-accent) 0%, var(--theme-tertiary) 100%);
+  box-shadow: 0 0 1rem rgba(var(--theme-accent-rgb), 0.5);
+}
+
+.celestial-theme .cosmic-orbit {
+  border-color: rgba(var(--theme-tertiary-rgb), 0.3);
+}
+
+.golden-theme .loading-spinner {
+  color: var(--theme-secondary);
+}
+
+.golden-theme .loading-dot {
+  background-color: var(--theme-secondary);
+}
+
+.golden-theme .loading-pulse {
+  background-color: var(--theme-secondary);
+}
+
+.golden-theme .cosmic-planet-1 {
+  background-color: var(--theme-accent);
+}
+
+.golden-theme .cosmic-planet-2 {
+  background-color: var(--theme-secondary);
+}
+
+.golden-theme .cosmic-planet-3 {
+  background-color: var(--theme-primary);
+}
+
+.golden-theme .cosmic-sun {
+  background: radial-gradient(circle, var(--theme-accent) 0%, var(--theme-secondary) 100%);
+  box-shadow: 0 0 1rem rgba(var(--theme-accent-rgb), 0.5);
+}
+
+.golden-theme .cosmic-orbit {
+  border-color: rgba(var(--theme-secondary-rgb), 0.3);
+}

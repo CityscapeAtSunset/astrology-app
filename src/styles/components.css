@@ -1,0 +1,574 @@
+/* Component-specific styles for the Astrology App */
+
+/* Chart Components */
+.chart-wheel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-width: 500px;
+  max-height: 500px;
+  margin: 0 auto;
+}
+
+.chart-wheel svg {
+  width: 100%;
+  height: 100%;
+}
+
+.chart-wheel-background {
+  fill: var(--chart-wheel-background);
+  stroke: var(--chart-wheel-border);
+  stroke-width: 2;
+}
+
+.chart-wheel-grid {
+  stroke: var(--chart-wheel-grid);
+  stroke-width: 1;
+  fill: none;
+}
+
+.chart-wheel-house {
+  fill: var(--chart-wheel-house-fill);
+  stroke: var(--chart-wheel-house-border);
+  stroke-width: 1;
+}
+
+.chart-wheel-text {
+  fill: var(--chart-wheel-text);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+.chart-wheel-planet {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.chart-wheel-planet:hover {
+  transform: scale(1.1);
+}
+
+.chart-wheel-aspect {
+  stroke-width: 1;
+  fill: none;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.chart-wheel-aspect:hover {
+  opacity: 1;
+}
+
+/* Planet Position Components */
+.planet-position {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-sm);
+  border-radius: var(--border-radius-md);
+  background-color: var(--ion-surface-color);
+  margin-bottom: var(--spacing-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.planet-position:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.planet-symbol {
+  font-size: var(--font-size-xl);
+  margin-right: var(--spacing-md);
+  width: 2rem;
+  text-align: center;
+}
+
+.planet-info {
+  flex: 1;
+}
+
+.planet-name {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-base);
+  margin-bottom: 0.25rem;
+}
+
+.planet-details {
+  font-size: var(--font-size-sm);
+  color: var(--ion-color-medium);
+}
+
+.planet-retrograde {
+  color: var(--ion-color-danger);
+  font-weight: var(--font-weight-medium);
+  margin-left: var(--spacing-sm);
+}
+
+/* Aspect Line Components */
+.aspect-line {
+  stroke-width: 2;
+  fill: none;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.aspect-line:hover {
+  opacity: 1;
+}
+
+.aspect-line-conjunction {
+  stroke: var(--conjunction-color);
+}
+
+.aspect-line-opposition {
+  stroke: var(--opposition-color);
+}
+
+.aspect-line-trine {
+  stroke: var(--trine-color);
+}
+
+.aspect-line-square {
+  stroke: var(--square-color);
+}
+
+.aspect-line-sextile {
+  stroke: var(--sextile-color);
+}
+
+.aspect-line-quincunx {
+  stroke: var(--quincunx-color);
+}
+
+.aspect-line-semi-sextile {
+  stroke: var(--semi-sextile-color);
+}
+
+/* Profile Components */
+.profile-card {
+  background-color: var(--ion-surface-color);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.profile-avatar {
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--border-radius-full);
+  background-color: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-weight-semibold);
+  margin-right: var(--spacing-md);
+}
+
+.profile-name {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: 0.25rem;
+}
+
+.profile-details {
+  font-size: var(--font-size-sm);
+  color: var(--ion-color-medium);
+}
+
+.profile-birth-data {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.profile-birth-data-item {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-sm);
+}
+
+.profile-birth-data-label {
+  font-weight: var(--font-weight-medium);
+  margin-right: var(--spacing-sm);
+  color: var(--ion-color-medium);
+}
+
+/* Horoscope Components */
+.horoscope-card {
+  background-color: var(--ion-surface-color);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  box-shadow: var(--shadow);
+  border-left: 4px solid var(--ion-color-primary);
+}
+
+.horoscope-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.horoscope-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+}
+
+.horoscope-date {
+  font-size: var(--font-size-sm);
+  color: var(--ion-color-medium);
+}
+
+.horoscope-content {
+  margin-bottom: var(--spacing-md);
+  line-height: var(--line-height-relaxed);
+}
+
+.horoscope-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+.horoscope-category {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--border-radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.horoscope-category-love {
+  background-color: var(--ion-color-tertiary);
+  color: var(--ion-color-tertiary-contrast);
+}
+
+.horoscope-category-career {
+  background-color: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+}
+
+.horoscope-category-health {
+  background-color: var(--ion-color-success);
+  color: var(--ion-color-success-contrast);
+}
+
+.horoscope-category-finance {
+  background-color: var(--ion-color-warning);
+  color: var(--ion-color-warning-contrast);
+}
+
+.horoscope-intensity {
+  display: flex;
+  align-items: center;
+  margin-top: var(--spacing-sm);
+}
+
+.horoscope-intensity-label {
+  font-size: var(--font-size-xs);
+  margin-right: var(--spacing-sm);
+  color: var(--ion-color-medium);
+}
+
+.horoscope-intensity-bar {
+  flex: 1;
+  height: 4px;
+  background-color: var(--ion-color-light);
+  border-radius: var(--border-radius-full);
+  overflow: hidden;
+}
+
+.horoscope-intensity-fill {
+  height: 100%;
+  background-color: var(--ion-color-primary);
+  transition: width 0.3s ease;
+}
+
+/* Form Components */
+.birth-data-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.form-label {
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-sm);
+  color: var(--ion-color-dark);
+}
+
+.form-input {
+  padding: var(--spacing-sm);
+  border: 1px solid var(--ion-color-light);
+  border-radius: var(--border-radius-md);
+  font-size: var(--font-size-base);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--ion-color-primary);
+  box-shadow: 0 0 0 3px rgba(var(--ion-color-primary-rgb), 0.2);
+}
+
+.form-input-error {
+  border-color: var(--ion-color-danger);
+}
+
+.form-error {
+  font-size: var(--font-size-xs);
+  color: var(--ion-color-danger);
+  margin-top: var(--spacing-xs);
+}
+
+.form-checkbox {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.form-checkbox-input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--ion-color-primary);
+}
+
+.form-select {
+  padding: var(--spacing-sm);
+  border: 1px solid var(--ion-color-light);
+  border-radius: var(--border-radius-md);
+  font-size: var(--font-size-base);
+  background-color: var(--ion-background-color);
+  color: var(--ion-text-color);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-select:focus {
+  outline: none;
+  border-color: var(--ion-color-primary);
+  box-shadow: 0 0 0 3px rgba(var(--ion-color-primary-rgb), 0.2);
+}
+
+/* Button Components */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: none;
+  border-radius: var(--border-radius-md);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+  text-decoration: none;
+  min-height: 2.5rem;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-primary {
+  background-color: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--ion-color-primary-shade);
+}
+
+.btn-secondary {
+  background-color: var(--ion-color-secondary);
+  color: var(--ion-color-secondary-contrast);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--ion-color-secondary-shade);
+}
+
+.btn-tertiary {
+  background-color: var(--ion-color-tertiary);
+  color: var(--ion-color-tertiary-contrast);
+}
+
+.btn-tertiary:hover:not(:disabled) {
+  background-color: var(--ion-color-tertiary-shade);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--ion-color-primary);
+  border: 1px solid var(--ion-color-primary);
+}
+
+.btn-outline:hover:not(:disabled) {
+  background-color: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--ion-color-primary);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background-color: rgba(var(--ion-color-primary-rgb), 0.1);
+}
+
+.btn-sm {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  min-height: 2rem;
+}
+
+.btn-lg {
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-size: var(--font-size-lg);
+  min-height: 3rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.btn-icon {
+  gap: var(--spacing-sm);
+}
+
+.btn-icon-leading {
+  flex-direction: row;
+}
+
+.btn-icon-trailing {
+  flex-direction: row-reverse;
+}
+
+/* Loading Components */
+.loading-spinner {
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 2px solid var(--ion-color-light);
+  border-radius: 50%;
+  border-top-color: var(--ion-color-primary);
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(var(--ion-background-color-rgb), 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-index-modal);
+}
+
+.loading-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.loading-text {
+  font-size: var(--font-size-base);
+  color: var(--ion-text-color);
+}
+
+/* Modal Components */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-index-modal);
+}
+
+.modal-content {
+  background-color: var(--ion-surface-color);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.modal-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: var(--font-size-xl);
+  color: var(--ion-color-medium);
+  cursor: pointer;
+  padding: var(--spacing-xs);
+  border-radius: var(--border-radius-sm);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.modal-close:hover {
+  background-color: var(--ion-color-light);
+  color: var(--ion-color-dark);
+}
+
+.modal-body {
+  margin-bottom: var(--spacing-md);
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+}

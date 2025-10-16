@@ -1,0 +1,415 @@
+/* Home page styles for the Astrology App */
+
+.home-content {
+  --background: var(--theme-background);
+}
+
+.home-container {
+  min-height: 100vh;
+  padding-bottom: 80px; /* Space for bottom navigation */
+}
+
+/* Header styles */
+.home-header {
+  --background: var(--theme-surface);
+  --border-color: var(--theme-border);
+  box-shadow: 0 2px 10px rgba(74, 35, 90, 0.2);
+}
+
+.home-title {
+  color: var(--theme-tertiary);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-xl);
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl) var(--spacing-md);
+  background: linear-gradient(135deg, var(--theme-background) 0%, var(--theme-surface) 100%);
+  overflow: hidden;
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 600px;
+  z-index: 2;
+  position: relative;
+}
+
+.hero-icon-container {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto var(--spacing-lg);
+  position: relative;
+}
+
+.hero-icon {
+  font-size: 4rem;
+  color: var(--theme-tertiary);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-sun {
+  color: var(--theme-accent);
+  filter: drop-shadow(0 0 20px rgba(var(--theme-accent-rgb), 0.6));
+}
+
+.hero-title {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--theme-text);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.2;
+  background: linear-gradient(135deg, var(--theme-tertiary) 0%, var(--theme-accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: var(--font-size-lg);
+  color: var(--theme-text-secondary);
+  margin-bottom: var(--spacing-xl);
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-button-primary {
+  background: linear-gradient(135deg, var(--theme-tertiary) 0%, var(--theme-secondary) 100%);
+  color: var(--theme-background);
+  border: none;
+  box-shadow: 0 4px 15px rgba(var(--theme-tertiary-rgb), 0.4);
+}
+
+.hero-button-secondary {
+  border-color: var(--theme-accent);
+  color: var(--theme-accent);
+}
+
+.hero-button-secondary:hover {
+  background-color: var(--theme-accent);
+  color: var(--theme-background);
+}
+
+/* Animated stars background */
+.hero-stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.star {
+  position: absolute;
+  background-color: var(--theme-accent);
+  border-radius: 50%;
+  opacity: 0.8;
+  box-shadow: 0 0 10px rgba(var(--theme-accent-rgb), 0.8);
+}
+
+/* Features Section */
+.features-section {
+  padding: var(--spacing-xl) var(--spacing-md);
+  background-color: var(--theme-background);
+}
+
+.section-title {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--theme-text);
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -var(--spacing-md);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--theme-tertiary), var(--theme-accent));
+  border-radius: var(--border-radius-full);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-lg);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  padding: var(--spacing-lg);
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  min-height: 280px;
+}
+
+.feature-icon-container {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--theme-surface) 0%, var(--theme-card-bg) 100%);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: var(--spacing-md);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: var(--theme-tertiary);
+}
+
+.feature-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--theme-text);
+  margin: 0;
+}
+
+.feature-description {
+  font-size: var(--font-size-base);
+  color: var(--theme-text-secondary);
+  line-height: 1.6;
+  margin: 0;
+  flex: 1;
+}
+
+.feature-button {
+  margin-top: auto;
+  color: var(--theme-tertiary);
+  border-color: var(--theme-tertiary);
+}
+
+.feature-button:hover {
+  background-color: var(--theme-tertiary);
+  color: var(--theme-background);
+}
+
+/* Profile Section */
+.profile-section {
+  padding: var(--spacing-xl) var(--spacing-md);
+  background-color: var(--theme-surface);
+}
+
+.profile-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.profile-card {
+  padding: var(--spacing-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-name {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--theme-text);
+  margin: 0;
+}
+
+.profile-zodiac {
+  font-size: var(--font-size-lg);
+  color: var(--theme-text-secondary);
+  margin: 0;
+  text-transform: capitalize;
+}
+
+/* Theme variations */
+.mystical-theme .hero-section {
+  background: linear-gradient(135deg, var(--theme-background) 0%, var(--theme-surface) 100%);
+}
+
+.mystical-theme .hero-icon {
+  color: var(--theme-tertiary);
+}
+
+.mystical-theme .star {
+  background-color: var(--theme-accent);
+  box-shadow: 0 0 10px rgba(var(--theme-accent-rgb), 0.8);
+}
+
+.celestial-theme .hero-section {
+  background: linear-gradient(135deg, var(--theme-background) 0%, var(--theme-surface) 100%);
+}
+
+.celestial-theme .hero-icon {
+  color: var(--theme-tertiary);
+}
+
+.celestial-theme .star {
+  background-color: var(--theme-accent);
+  box-shadow: 0 0 10px rgba(var(--theme-accent-rgb), 0.8);
+}
+
+.golden-theme .hero-section {
+  background: linear-gradient(135deg, var(--theme-background) 0%, var(--theme-surface) 100%);
+}
+
+.golden-theme .hero-icon {
+  color: var(--theme-secondary);
+}
+
+.golden-theme .star {
+  background-color: var(--theme-accent);
+  box-shadow: 0 0 10px rgba(var(--theme-accent-rgb), 0.8);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 50vh;
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+  
+  .hero-icon-container {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .hero-icon {
+    font-size: 3rem;
+  }
+  
+  .hero-title {
+    font-size: var(--font-size-3xl);
+  }
+  
+  .hero-subtitle {
+    font-size: var(--font-size-base);
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .features-section {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+  
+  .section-title {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+  
+  .feature-card {
+    padding: var(--spacing-md);
+    min-height: 240px;
+  }
+  
+  .feature-icon-container {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .feature-icon {
+    font-size: 2rem;
+  }
+  
+  .profile-section {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+  
+  .profile-cards {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    min-height: 40vh;
+    padding: var(--spacing-md) var(--spacing-sm);
+  }
+  
+  .hero-icon-container {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .hero-icon {
+    font-size: 2.5rem;
+  }
+  
+  .hero-title {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .hero-subtitle {
+    font-size: var(--font-size-sm);
+  }
+  
+  .features-section,
+  .profile-section {
+    padding: var(--spacing-md) var(--spacing-sm);
+  }
+  
+  .section-title {
+    font-size: var(--font-size-xl);
+  }
+  
+  .feature-card {
+    padding: var(--spacing-sm);
+    min-height: 200px;
+  }
+  
+  .feature-icon-container {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .feature-icon {
+    font-size: 1.5rem;
+  }
+  
+  .feature-title {
+    font-size: var(--font-size-lg);
+  }
+  
+  .feature-description {
+    font-size: var(--font-size-sm);
+  }
+}

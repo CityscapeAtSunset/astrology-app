@@ -1,0 +1,270 @@
+/* CSS Variables for the Astrology App */
+
+:root {
+  /* Primary Colors */
+  --ion-color-primary: #6C5CE7;
+  --ion-color-primary-rgb: 108, 92, 231;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #5f51ca;
+  --ion-color-primary-tint: #7a6cea;
+
+  /* Secondary Colors */
+  --ion-color-secondary: #A29BFE;
+  --ion-color-secondary-rgb: 162, 155, 254;
+  --ion-color-secondary-contrast: #000000;
+  --ion-color-secondary-contrast-rgb: 0, 0, 0;
+  --ion-color-secondary-shade: #8f89e0;
+  --ion-color-secondary-tint: #aba5fe;
+
+  /* Tertiary Colors */
+  --ion-color-tertiary: #FD79A8;
+  --ion-color-tertiary-rgb: 253, 121, 168;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #df6a94;
+  --ion-color-tertiary-tint: #fd86b2;
+
+  /* Success Colors */
+  --ion-color-success: #00B894;
+  --ion-color-success-rgb: 0, 184, 148;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #00a283;
+  --ion-color-success-tint: #1ac5a0;
+
+  /* Warning Colors */
+  --ion-color-warning: #FDCB6E;
+  --ion-color-warning-rgb: 253, 203, 110;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #dfb361;
+  --ion-color-warning-tint: #fdd17e;
+
+  /* Danger Colors */
+  --ion-color-danger: #E17055;
+  --ion-color-danger-rgb: 225, 112, 85;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #c6624a;
+  --ion-color-danger-tint: #e57e68;
+
+  /* Dark Colors */
+  --ion-color-dark: #2D3436;
+  --ion-color-dark-rgb: 45, 52, 54;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #282e30;
+  --ion-color-dark-tint: #42484a;
+
+  /* Medium Colors */
+  --ion-color-medium: #636E72;
+  --ion-color-medium-rgb: 99, 110, 114;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #576164;
+  --ion-color-medium-tint: #737d81;
+
+  /* Light Colors */
+  --ion-color-light: #DFE6E9;
+  --ion-color-light-rgb: 223, 230, 233;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #c4cbd0;
+  --ion-color-light-tint: #e1e8eb;
+
+  /* Astrology-specific Colors */
+  --astrology-fire: #E74C3C;
+  --astrology-fire-rgb: 231, 76, 60;
+  --astrology-earth: #2ECC71;
+  --astrology-earth-rgb: 46, 204, 113;
+  --astrology-air: #3498DB;
+  --astrology-air-rgb: 52, 152, 219;
+  --astrology-water: #5DADE2;
+  --astrology-water-rgb: 93, 173, 226;
+
+  /* Zodiac Sign Colors */
+  --aries-color: #E74C3C;
+  --taurus-color: #2ECC71;
+  --gemini-color: #3498DB;
+  --cancer-color: #5DADE2;
+  --leo-color: #F39C12;
+  --virgo-color: #2ECC71;
+  --libra-color: #3498DB;
+  --scorpio-color: #E74C3C;
+  --sagittarius-color: #F39C12;
+  --capricorn-color: #2ECC71;
+  --aquarius-color: #3498DB;
+  --pisces-color: #5DADE2;
+
+  /* Aspect Colors */
+  --conjunction-color: #FF6B6B;
+  --opposition-color: #4ECDC4;
+  --trine-color: #45B7D1;
+  --square-color: #F7DC6F;
+  --sextile-color: #BB8FCE;
+  --quincunx-color: #85C1E2;
+  --semi-sextile-color: #F8B739;
+
+  /* Chart Colors */
+  --chart-wheel-background: #1A1A2E;
+  --chart-wheel-border: #0F0F1E;
+  --chart-wheel-grid: #2D3561;
+  --chart-wheel-text: #F5F3F0;
+  --chart-wheel-house-fill: rgba(108, 92, 231, 0.1);
+  --chart-wheel-house-border: #6C5CE7;
+
+  /* Background Colors */
+  --ion-background-color: #FFFFFF;
+  --ion-background-color-rgb: 255, 255, 255;
+  --ion-text-color: #2D3436;
+  --ion-text-color-rgb: 45, 52, 54;
+
+  /* Surface Colors */
+  --ion-surface-color: #F5F3F0;
+  --ion-surface-color-rgb: 245, 243, 240;
+
+  /* Border Colors */
+  --ion-border-color: #DFE6E9;
+  --ion-border-color-rgb: 223, 230, 233;
+
+  /* Shadow Colors */
+  --ion-shadow-color: rgba(0, 0, 0, 0.1);
+  --ion-shadow-color-rgb: 0, 0, 0;
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+
+  /* Border Radius */
+  --border-radius-sm: 0.25rem;
+  --border-radius-md: 0.5rem;
+  --border-radius-lg: 0.75rem;
+  --border-radius-xl: 1rem;
+  --border-radius-full: 9999px;
+
+  /* Typography */
+  --font-family-primary: 'Inter', 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  --font-family-secondary: ' Georgia', 'Times New Roman', serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* Z-index */
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1020;
+  --z-index-fixed: 1030;
+  --z-index-modal-backdrop: 1040;
+  --z-index-modal: 1050;
+  --z-index-popover: 1060;
+  --z-index-tooltip: 1070;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+  --transition-slow: 0.5s ease-in-out;
+
+  /* Breakpoints */
+  --breakpoint-xs: 0;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1200px;
+}
+
+/* Dark theme variables */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Background Colors */
+    --ion-background-color: #1A1A2E;
+    --ion-background-color-rgb: 26, 26, 46;
+    --ion-text-color: #F5F3F0;
+    --ion-text-color-rgb: 245, 243, 240;
+
+    /* Surface Colors */
+    --ion-surface-color: #16213E;
+    --ion-surface-color-rgb: 22, 33, 62;
+
+    /* Border Colors */
+    --ion-border-color: #2C3E50;
+    --ion-border-color-rgb: 44, 62, 80;
+
+    /* Shadow Colors */
+    --ion-shadow-color: rgba(0, 0, 0, 0.3);
+    --ion-shadow-color-rgb: 0, 0, 0;
+
+    /* Adjusted Light Colors for Dark Mode */
+    --ion-color-light: #2C3E50;
+    --ion-color-light-rgb: 44, 62, 80;
+    --ion-color-light-contrast: #ffffff;
+    --ion-color-light-contrast-rgb: 255, 255, 255;
+    --ion-color-light-shade: #273747;
+    --ion-color-light-tint: #3e4f62;
+
+    /* Adjusted Medium Colors for Dark Mode */
+    --ion-color-medium: #7F8C8D;
+    --ion-color-medium-rgb: 127, 140, 141;
+    --ion-color-medium-contrast: #ffffff;
+    --ion-color-medium-contrast-rgb: 255, 255, 255;
+    --ion-color-medium-shade: #707b7c;
+    --ion-color-medium-tint: #8c9a9a;
+  }
+}
+
+/* Ionic CSS variables for ion-item and other components */
+.ion-color-fire {
+  --ion-color-base: var(--astrology-fire);
+  --ion-color-base-rgb: var(--astrology-fire-rgb);
+  --ion-color-contrast: #ffffff;
+  --ion-color-contrast-rgb: 255, 255, 255;
+  --ion-color-shade: #c44133;
+  --ion-color-tint: #eb5e50;
+}
+
+.ion-color-earth {
+  --ion-color-base: var(--astrology-earth);
+  --ion-color-base-rgb: var(--astrology-earth-rgb);
+  --ion-color-contrast: #ffffff;
+  --ion-color-contrast-rgb: 255, 255, 255;
+  --ion-color-shade: #28b463;
+  --ion-color-tint: #44d179;
+}
+
+.ion-color-air {
+  --ion-color-base: var(--astrology-air);
+  --ion-color-base-rgb: var(--astrology-air-rgb);
+  --ion-color-contrast: #ffffff;
+  --ion-color-contrast-rgb: 255, 255, 255;
+  --ion-color-shade: #2e86c1;
+  --ion-color-tint: #48a9df;
+}
+
+.ion-color-water {
+  --ion-color-base: var(--astrology-water);
+  --ion-color-base-rgb: var(--astrology-water-rgb);
+  --ion-color-contrast: #ffffff;
+  --ion-color-contrast-rgb: 255, 255, 255;
+  --ion-color-shade: #5299c9;
+  --ion-color-tint: #73c5e6;
+}

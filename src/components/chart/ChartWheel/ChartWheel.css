@@ -1,0 +1,489 @@
+/* ChartWheel component styles for the Astrology App */
+
+.chart-wheel-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.chart-wheel {
+  display: block;
+  user-select: none;
+  touch-action: none;
+}
+
+/* Wheel elements */
+.wheel-background {
+  filter: drop-shadow(0 0 10px rgba(108, 92, 231, 0.3));
+}
+
+.zodiac-segment {
+  transition: fill 0.2s ease;
+}
+
+.zodiac-segment:hover {
+  fill: rgba(108, 92, 231, 0.2);
+}
+
+.zodiac-symbol {
+  font-family: 'Times New Roman', serif;
+  font-weight: bold;
+  pointer-events: none;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.5);
+}
+
+.house-line {
+  stroke-dasharray: 2, 2;
+  opacity: 0.7;
+}
+
+.house-number {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  pointer-events: none;
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Planet elements */
+.planet {
+  transition: all 0.2s ease;
+}
+
+.planet-circle {
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.3));
+  transition: all 0.2s ease;
+}
+
+.planet-symbol {
+  font-family: 'Times New Roman', serif;
+  font-weight: bold;
+  pointer-events: none;
+}
+
+.planet:hover .planet-circle {
+  filter: drop-shadow(0 0 6px rgba(108, 92, 231, 0.6));
+}
+
+.planet.selected .planet-circle {
+  stroke-width: 3;
+  filter: drop-shadow(0 0 8px rgba(108, 92, 231, 0.8));
+}
+
+.planet-tooltip {
+  pointer-events: none;
+  animation: fadeIn 0.2s ease;
+}
+
+/* Aspect lines */
+.aspect-line {
+  transition: all 0.2s ease;
+}
+
+.aspect:hover .aspect-line {
+  stroke-width: 3;
+  filter: drop-shadow(0 0 3px currentColor);
+}
+
+/* Center point */
+.center-point {
+  filter: drop-shadow(0 0 3px rgba(108, 92, 231, 0.6));
+}
+
+/* Controls */
+.chart-controls {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  display: flex;
+  gap: 8px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.chart-wheel-container:hover .chart-controls {
+  opacity: 1;
+}
+
+.control-button {
+  background-color: rgba(26, 26, 46, 0.8);
+  border: 1px solid #6C5CE7;
+  color: #F5F3F0;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(4px);
+}
+
+.control-button:hover {
+  background-color: rgba(108, 92, 231, 0.8);
+  transform: translateY(-1px);
+}
+
+.control-button:active {
+  transform: translateY(0);
+}
+
+/* Aspect type styles */
+.aspect.conjunction .aspect-line {
+  stroke: #FF6B6B;
+}
+
+.aspect.opposition .aspect-line {
+  stroke: #4ECDC4;
+}
+
+.aspect.trine .aspect-line {
+  stroke: #45B7D1;
+}
+
+.aspect.square .aspect-line {
+  stroke: #F7DC6F;
+}
+
+.aspect.sextile .aspect-line {
+  stroke: #BB8FCE;
+}
+
+.aspect.quincunx .aspect-line {
+  stroke: #85C1E2;
+  stroke-dasharray: 5,5;
+}
+
+.aspect.semi-sextile .aspect-line {
+  stroke: #F8B739;
+}
+
+/* Retrograde planet indicator */
+.planet-circle[fill="#E74C3C"] {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Loading state */
+.chart-wheel.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.chart-wheel.loading::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  margin: -20px 0 0 -20px;
+  border: 3px solid rgba(108, 92, 231, 0.3);
+  border-top: 3px solid #6C5CE7;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .chart-controls {
+    bottom: 5px;
+    right: 5px;
+    gap: 6px;
+  }
+  
+  .control-button {
+    padding: 4px 8px;
+    font-size: 10px;
+  }
+  
+  .zodiac-symbol {
+    font-size: 12px;
+  }
+  
+  .house-number {
+    font-size: 10px;
+  }
+  
+  .planet-symbol {
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .chart-controls {
+    bottom: 5px;
+    right: 5px;
+    gap: 4px;
+  }
+  
+  .control-button {
+    padding: 3px 6px;
+    font-size: 9px;
+  }
+  
+  .zodiac-symbol {
+    font-size: 10px;
+  }
+  
+  .house-number {
+    font-size: 9px;
+  }
+  
+  .planet-symbol {
+    font-size: 7px;
+  }
+}
+
+/* Theme variations */
+.mystical-theme .chart-wheel {
+  filter: drop-shadow(0 0 15px rgba(74, 35, 90, 0.3));
+}
+
+.mystical-theme .wheel-background {
+  fill: var(--theme-background);
+  stroke: var(--theme-tertiary);
+}
+
+.mystical-theme .zodiac-segment {
+  fill: rgba(var(--theme-tertiary-rgb), 0.05);
+  stroke: var(--theme-tertiary);
+}
+
+.mystical-theme .zodiac-segment:hover {
+  fill: rgba(var(--theme-tertiary-rgb), 0.15);
+}
+
+.mystical-theme .zodiac-symbol {
+  fill: var(--theme-text);
+}
+
+.mystical-theme .house-line {
+  stroke: var(--theme-tertiary);
+}
+
+.mystical-theme .house-number {
+  fill: var(--theme-text);
+}
+
+.mystical-theme .planet-circle {
+  fill: var(--theme-text);
+  stroke: var(--theme-tertiary);
+}
+
+.mystical-theme .planet-symbol {
+  fill: var(--theme-background);
+}
+
+.mystical-theme .center-point {
+  fill: var(--theme-tertiary);
+}
+
+.mystical-theme .control-button {
+  background-color: rgba(var(--theme-surface-rgb), 0.8);
+  border-color: var(--theme-tertiary);
+  color: var(--theme-text);
+}
+
+.mystical-theme .control-button:hover {
+  background-color: rgba(var(--theme-tertiary-rgb), 0.8);
+  color: var(--theme-background);
+}
+
+.celestial-theme .chart-wheel {
+  filter: drop-shadow(0 0 15px rgba(108, 92, 231, 0.3));
+}
+
+.celestial-theme .wheel-background {
+  fill: var(--theme-background);
+  stroke: var(--theme-tertiary);
+}
+
+.celestial-theme .zodiac-segment {
+  fill: rgba(var(--theme-tertiary-rgb), 0.05);
+  stroke: var(--theme-tertiary);
+}
+
+.celestial-theme .zodiac-segment:hover {
+  fill: rgba(var(--theme-tertiary-rgb), 0.15);
+}
+
+.celestial-theme .zodiac-symbol {
+  fill: var(--theme-text);
+}
+
+.celestial-theme .house-line {
+  stroke: var(--theme-tertiary);
+}
+
+.celestial-theme .house-number {
+  fill: var(--theme-text);
+}
+
+.celestial-theme .planet-circle {
+  fill: var(--theme-text);
+  stroke: var(--theme-tertiary);
+}
+
+.celestial-theme .planet-symbol {
+  fill: var(--theme-background);
+}
+
+.celestial-theme .center-point {
+  fill: var(--theme-tertiary);
+}
+
+.celestial-theme .control-button {
+  background-color: rgba(var(--theme-surface-rgb), 0.8);
+  border-color: var(--theme-tertiary);
+  color: var(--theme-text);
+}
+
+.celestial-theme .control-button:hover {
+  background-color: rgba(var(--theme-tertiary-rgb), 0.8);
+  color: var(--theme-background);
+}
+
+.golden-theme .chart-wheel {
+  filter: drop-shadow(0 0 15px rgba(185, 119, 14, 0.3));
+}
+
+.golden-theme .wheel-background {
+  fill: var(--theme-background);
+  stroke: var(--theme-secondary);
+}
+
+.golden-theme .zodiac-segment {
+  fill: rgba(var(--theme-secondary-rgb), 0.05);
+  stroke: var(--theme-secondary);
+}
+
+.golden-theme .zodiac-segment:hover {
+  fill: rgba(var(--theme-secondary-rgb), 0.15);
+}
+
+.golden-theme .zodiac-symbol {
+  fill: var(--theme-text);
+}
+
+.golden-theme .house-line {
+  stroke: var(--theme-secondary);
+}
+
+.golden-theme .house-number {
+  fill: var(--theme-text);
+}
+
+.golden-theme .planet-circle {
+  fill: var(--theme-text);
+  stroke: var(--theme-secondary);
+}
+
+.golden-theme .planet-symbol {
+  fill: var(--theme-background);
+}
+
+.golden-theme .center-point {
+  fill: var(--theme-secondary);
+}
+
+.golden-theme .control-button {
+  background-color: rgba(var(--theme-surface-rgb), 0.8);
+  border-color: var(--theme-secondary);
+  color: var(--theme-text);
+}
+
+.golden-theme .control-button:hover {
+  background-color: rgba(var(--theme-secondary-rgb), 0.8);
+  color: var(--theme-background);
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .chart-wheel {
+    filter: drop-shadow(0 0 15px rgba(108, 92, 231, 0.4));
+  }
+  
+  .wheel-background {
+    fill: var(--theme-background);
+    stroke: var(--theme-tertiary);
+  }
+  
+  .zodiac-segment {
+    fill: rgba(var(--theme-tertiary-rgb), 0.08);
+  }
+  
+  .zodiac-segment:hover {
+    fill: rgba(var(--theme-tertiary-rgb), 0.2);
+  }
+  
+  .control-button {
+    background-color: rgba(var(--theme-surface-rgb), 0.9);
+  }
+}
+
+/* Print styles */
+@media print {
+  .chart-controls {
+    display: none;
+  }
+  
+  .chart-wheel {
+    filter: none;
+  }
+  
+  .wheel-background {
+    fill: white;
+    stroke: black;
+  }
+  
+  .zodiac-segment {
+    fill: rgba(0, 0, 0, 0.05);
+    stroke: black;
+  }
+  
+  .zodiac-symbol,
+  .house-number,
+  .planet-symbol {
+    fill: black;
+  }
+  
+  .planet-circle {
+    fill: white;
+    stroke: black;
+  }
+  
+  .aspect-line {
+    stroke: black;
+  }
+  
+  .center-point {
+    fill: black;
+  }
+}

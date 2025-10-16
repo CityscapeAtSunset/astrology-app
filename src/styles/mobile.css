@@ -1,0 +1,301 @@
+/* Mobile-specific styles for Android optimization */
+
+/* Android-specific viewport and safe area handling */
+:root {
+  --safe-area-inset-top: env(safe-area-inset-top, 0px);
+  --safe-area-inset-right: env(safe-area-inset-right, 0px);
+  --safe-area-inset-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-area-inset-left: env(safe-area-inset-left, 0px);
+  
+  /* Minimum touch target size for Android (48dp) */
+  --min-touch-target: 48px;
+  
+  /* Android-specific spacing */
+  --android-spacing-xs: 4px;
+  --android-spacing-sm: 8px;
+  --android-spacing-md: 16px;
+  --android-spacing-lg: 24px;
+  --android-spacing-xl: 32px;
+}
+
+/* Base mobile styles */
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+    /* Fix for 100vh issues on mobile browsers */
+    height: 100vh;
+    height: -webkit-fill-available;
+  }
+  
+  body {
+    /* Prevent overscroll bounce on Android */
+    overscroll-behavior: contain;
+    /* Improve touch scrolling performance */
+    -webkit-overflow-scrolling: touch;
+    /* Prevent text selection on touch interactions */
+    -webkit-user-select: none;
+    user-select: none;
+    /* Prevent callout on tap and hold */
+    -webkit-touch-callout: none;
+    /* Prevent highlight on tap */
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  /* Safe area padding for notched devices */
+  .safe-area-top {
+    padding-top: var(--safe-area-inset-top);
+  }
+  
+  .safe-area-bottom {
+    padding-bottom: var(--safe-area-inset-bottom);
+  }
+  
+  .safe-area-left {
+    padding-left: var(--safe-area-inset-left);
+  }
+  
+  .safe-area-right {
+    padding-right: var(--safe-area-inset-right);
+  }
+  
+  .safe-area-all {
+    padding: var(--safe-area-inset-top) var(--safe-area-inset-right) var(--safe-area-inset-bottom) var(--safe-area-inset-left);
+  }
+  
+  /* Touch-friendly buttons and interactive elements */
+  button, .btn, a, ion-button, [role="button"] {
+    min-height: var(--min-touch-target);
+    min-width: var(--min-touch-target);
+    padding: 12px 16px;
+    /* Prevent zoom on double tap */
+    touch-action: manipulation;
+  }
+  
+  /* Input fields for mobile */
+  input, textarea, select, ion-input, ion-textarea {
+    min-height: var(--min-touch-target);
+    font-size: 16px; /* Prevent zoom on focus in iOS/Android */
+    padding: 12px;
+    border-radius: 8px;
+  }
+  
+  /* Chart optimizations for mobile */
+  .chart-wheel {
+    max-width: 100%;
+    height: auto;
+    touch-action: pan-x pan-y;
+  }
+  
+  /* Navigation optimizations */
+  .navigation, ion-tab-bar {
+    height: 56px; /* Standard Android bottom navigation height */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  
+  .nav-item {
+    min-height: var(--min-touch-target);
+    min-width: var(--min-touch-target);
+    padding: 8px 12px;
+  }
+  
+  /* Card optimizations */
+  .card, ion-card {
+    margin: var(--android-spacing-sm);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Modal optimizations */
+  .modal, ion-modal {
+    padding: var(--android-spacing-md);
+  }
+  
+  .modal-content, ion-modal-content {
+    border-radius: 16px;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+  
+  /* List optimizations */
+  .list, ion-list {
+    padding: 0;
+  }
+  
+  .list-item, ion-item {
+    min-height: var(--min-touch-target);
+    padding: var(--android-spacing-sm) var(--android-spacing-md);
+  }
+  
+  /* Form optimizations */
+  .form-group {
+    margin-bottom: var(--android-spacing-md);
+  }
+  
+  .form-label {
+    margin-bottom: var(--android-spacing-xs);
+    font-weight: 500;
+  }
+  
+  /* Loading optimizations */
+  .loading, ion-loading {
+    padding: var(--android-spacing-lg);
+  }
+  
+  /* Toast notifications */
+  .toast, ion-toast {
+    margin: var(--android-spacing-md);
+    border-radius: 8px;
+    padding: var(--android-spacing-sm) var(--android-spacing-md);
+  }
+}
+
+/* Small screen optimizations (under 5 inches) */
+@media (max-width: 360px) {
+  html {
+    font-size: 12px;
+  }
+  
+  .card, ion-card {
+    margin: var(--android-spacing-xs);
+  }
+  
+  .navigation, ion-tab-bar {
+    height: 48px;
+  }
+  
+  .nav-item {
+    padding: 6px 8px;
+  }
+  
+  button, .btn, ion-button {
+    padding: 10px 12px;
+  }
+  
+  input, textarea, select, ion-input, ion-textarea {
+    padding: 10px;
+  }
+}
+
+/* Large screen and tablet optimizations */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .card, ion-card {
+    margin: var(--android-spacing-md);
+  }
+  
+  .navigation, ion-tab-bar {
+    height: 64px;
+  }
+  
+  .modal-content, ion-modal-content {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+/* Landscape optimizations */
+@media (orientation: landscape) and (max-height: 500px) {
+  .navigation, ion-tab-bar {
+    height: 48px;
+  }
+  
+  .modal-content, ion-modal-content {
+    max-height: 80vh;
+  }
+  
+  .safe-area-top {
+    padding-top: max(var(--safe-area-inset-top), 8px);
+  }
+  
+  .safe-area-bottom {
+    padding-bottom: max(var(--safe-area-inset-bottom), 8px);
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Optimize images for high DPI displays */
+  img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+  
+  /* Optimize borders for high DPI */
+  .border {
+    border-width: 0.5px;
+  }
+}
+
+/* Dark mode optimizations for Android */
+@media (prefers-color-scheme: dark) {
+  /* Reduce eye strain in dark mode */
+  .card, ion-card {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Improve contrast in dark mode */
+  .text-secondary {
+    opacity: 0.8;
+  }
+}
+
+/* Performance optimizations */
+.gpu-accelerated {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.smooth-scroll {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Haptic feedback indicators */
+.haptic-feedback {
+  position: relative;
+}
+
+.haptic-feedback::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  transform: translate(-50%, -50%) scale(0);
+  opacity: 0;
+  transition: transform 0.1s, opacity 0.1s;
+}
+
+.haptic-feedback.active::after {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+/* Keyboard handling */
+.keyboard-open {
+  /* Adjust layout when keyboard is open */
+  --keyboard-height: env(keyboard-inset-height, 0px);
+  margin-bottom: var(--keyboard-height);
+}
+
+/* Focus styles for better accessibility */
+button:focus-visible, 
+input:focus-visible, 
+textarea:focus-visible, 
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--ion-color-primary);
+  outline-offset: 2px;
+}

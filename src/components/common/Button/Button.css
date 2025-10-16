@@ -1,0 +1,345 @@
+/* Button component styles for the Astrology App */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: none;
+  border-radius: var(--border-radius-md);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+  min-height: 2.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(var(--ion-color-primary-rgb), 0.3);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Size variants */
+.btn-sm {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  min-height: 2rem;
+  gap: var(--spacing-xs);
+}
+
+.btn-md {
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-base);
+  min-height: 2.5rem;
+  gap: var(--spacing-sm);
+}
+
+.btn-lg {
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-size: var(--font-size-lg);
+  min-height: 3rem;
+  gap: var(--spacing-md);
+}
+
+/* Width variants */
+.btn-full-width {
+  width: 100%;
+}
+
+/* Shape variants */
+.btn-rounded {
+  border-radius: var(--border-radius-full);
+}
+
+/* Variant styles */
+.btn-primary {
+  background: linear-gradient(135deg, var(--ion-color-primary) 0%, var(--ion-color-primary-shade) 100%);
+  color: var(--ion-color-primary-contrast);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--ion-color-primary-shade) 0%, var(--ion-color-primary-tint) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(var(--ion-color-primary-rgb), 0.3);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, var(--ion-color-secondary) 0%, var(--ion-color-secondary-shade) 100%);
+  color: var(--ion-color-secondary-contrast);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--ion-color-secondary-shade) 0%, var(--ion-color-secondary-tint) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(var(--ion-color-secondary-rgb), 0.3);
+}
+
+.btn-tertiary {
+  background: linear-gradient(135deg, var(--ion-color-tertiary) 0%, var(--ion-color-tertiary-shade) 100%);
+  color: var(--ion-color-tertiary-contrast);
+}
+
+.btn-tertiary:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--ion-color-tertiary-shade) 0%, var(--ion-color-tertiary-tint) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(var(--ion-color-tertiary-rgb), 0.3);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--ion-color-primary);
+  border: 1px solid var(--ion-color-primary);
+  box-shadow: none;
+}
+
+.btn-outline:hover:not(:disabled) {
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(var(--ion-color-primary-rgb), 0.3);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ion-color-primary);
+  border: none;
+  box-shadow: none;
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: rgba(var(--ion-color-primary-rgb), 0.1);
+  transform: translateY(-2px);
+}
+
+/* Astrology variant with mystical theme */
+.btn-astrology {
+  background: linear-gradient(135deg, #4A235A 0%, #6C3483 50%, #9B59B6 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(155, 89, 182, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-astrology::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.btn-astrology:hover:not(:disabled)::before {
+  left: 100%;
+}
+
+.btn-astrology:hover:not(:disabled) {
+  background: linear-gradient(135deg, #6C3483 0%, #9B59B6 50%, #D7BDE2 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(155, 89, 182, 0.4);
+}
+
+/* Zodiac sign variants */
+.btn-zodiac-aries {
+  background: linear-gradient(135deg, var(--aries-color) 0%, #C0392B 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-taurus {
+  background: linear-gradient(135deg, var(--taurus-color) 0%, #239B56 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-gemini {
+  background: linear-gradient(135deg, var(--gemini-color) 0%, #2874A6 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-cancer {
+  background: linear-gradient(135deg, var(--cancer-color) 0%, #3498DB 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-leo {
+  background: linear-gradient(135deg, var(--leo-color) 0%, #D68910 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-virgo {
+  background: linear-gradient(135deg, var(--virgo-color) 0%, #239B56 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-libra {
+  background: linear-gradient(135deg, var(--libra-color) 0%, #2874A6 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-scorpio {
+  background: linear-gradient(135deg, var(--scorpio-color) 0%, #C0392B 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-sagittarius {
+  background: linear-gradient(135deg, var(--sagittarius-color) 0%, #D68910 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-capricorn {
+  background: linear-gradient(135deg, var(--capricorn-color) 0%, #239B56 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-aquarius {
+  background: linear-gradient(135deg, var(--aquarius-color) 0%, #2874A6 100%);
+  color: #FFFFFF;
+}
+
+.btn-zodiac-pisces {
+  background: linear-gradient(135deg, var(--pisces-color) 0%, #3498DB 100%);
+  color: #FFFFFF;
+}
+
+/* Loading state */
+.btn-loading {
+  pointer-events: none;
+}
+
+.btn-loading-content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.btn-spinner {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Icon styles */
+.btn-icon {
+  font-size: 1.2em;
+  flex-shrink: 0;
+}
+
+/* Mystical theme adjustments */
+.mystical-theme .btn {
+  box-shadow: 0 2px 8px rgba(74, 35, 90, 0.3);
+}
+
+.mystical-theme .btn-primary {
+  background: linear-gradient(135deg, var(--theme-tertiary) 0%, var(--theme-secondary) 100%);
+  color: var(--theme-text);
+}
+
+.mystical-theme .btn-outline {
+  border-color: var(--theme-tertiary);
+  color: var(--theme-tertiary);
+}
+
+.mystical-theme .btn-outline:hover:not(:disabled) {
+  background: var(--theme-tertiary);
+  color: var(--theme-background);
+}
+
+.mystical-theme .btn-ghost {
+  color: var(--theme-tertiary);
+}
+
+.mystical-theme .btn-ghost:hover:not(:disabled) {
+  background: rgba(var(--theme-tertiary-rgb), 0.1);
+}
+
+/* Celestial theme adjustments */
+.celestial-theme .btn {
+  box-shadow: 0 2px 8px rgba(108, 92, 231, 0.3);
+}
+
+.celestial-theme .btn-primary {
+  background: linear-gradient(135deg, var(--theme-tertiary) 0%, var(--theme-secondary) 100%);
+  color: var(--theme-text);
+}
+
+.celestial-theme .btn-outline {
+  border-color: var(--theme-tertiary);
+  color: var(--theme-tertiary);
+}
+
+.celestial-theme .btn-outline:hover:not(:disabled) {
+  background: var(--theme-tertiary);
+  color: var(--theme-background);
+}
+
+.celestial-theme .btn-ghost {
+  color: var(--theme-tertiary);
+}
+
+.celestial-theme .btn-ghost:hover:not(:disabled) {
+  background: rgba(var(--theme-tertiary-rgb), 0.1);
+}
+
+/* Golden theme adjustments */
+.golden-theme .btn {
+  box-shadow: 0 2px 8px rgba(185, 119, 14, 0.3);
+}
+
+.golden-theme .btn-primary {
+  background: linear-gradient(135deg, var(--theme-secondary) 0%, var(--theme-primary) 100%);
+  color: var(--theme-text);
+}
+
+.golden-theme .btn-outline {
+  border-color: var(--theme-secondary);
+  color: var(--theme-secondary);
+}
+
+.golden-theme .btn-outline:hover:not(:disabled) {
+  background: var(--theme-secondary);
+  color: var(--theme-background);
+}
+
+.golden-theme .btn-ghost {
+  color: var(--theme-secondary);
+}
+
+.golden-theme .btn-ghost:hover:not(:disabled) {
+  background: rgba(var(--theme-secondary-rgb), 0.1);
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .btn {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+  }
+  
+  .btn:hover:not(:disabled) {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+  }
+}

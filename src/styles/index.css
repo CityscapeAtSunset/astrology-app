@@ -1,0 +1,16 @@
+/* Import all styles for the Astrology App */
+
+/* CSS Variables - must be imported first */
+@import './variables.css';
+
+/* Global styles */
+@import './globals.css';
+
+/* Mobile-specific styles for Android optimization */
+@import './mobile.css';
+
+/* Component styles */
+@import './components.css';
+
+/* Theme styles */
+@import './themes.css';

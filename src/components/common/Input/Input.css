@@ -1,0 +1,429 @@
+/* Input component styles for the Astrology App */
+
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  width: 100%;
+}
+
+.input-label {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--ion-text-color);
+  margin-bottom: var(--spacing-xs);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.input-required {
+  color: var(--ion-color-danger);
+  font-weight: var(--font-weight-bold);
+}
+
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-field {
+  width: 100%;
+  padding: var(--spacing-sm);
+  border: 1px solid var(--ion-border-color);
+  border-radius: var(--border-radius-md);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  color: var(--ion-text-color);
+  background-color: var(--ion-background-color);
+  transition: all var(--transition-normal);
+  outline: none;
+}
+
+.input-field::placeholder {
+  color: var(--ion-color-medium);
+  opacity: 0.7;
+}
+
+.input-field:focus {
+  border-color: var(--ion-color-primary);
+  box-shadow: 0 0 0 3px rgba(var(--ion-color-primary-rgb), 0.2);
+}
+
+.input-field:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background-color: var(--ion-color-light);
+}
+
+.input-field:read-only {
+  background-color: var(--ion-color-light);
+  cursor: default;
+}
+
+/* Size variants */
+.input-sm .input-field {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: var(--font-size-sm);
+  min-height: 2rem;
+}
+
+.input-md .input-field {
+  padding: var(--spacing-sm);
+  font-size: var(--font-size-base);
+  min-height: 2.5rem;
+}
+
+.input-lg .input-field {
+  padding: var(--spacing-md);
+  font-size: var(--font-size-lg);
+  min-height: 3rem;
+}
+
+/* Icon positioning */
+.input-leading-icon .input-field {
+  padding-left: 2.5rem;
+}
+
+.input-trailing-icon .input-field {
+  padding-right: 2.5rem;
+}
+
+.input-leading-icon.input-trailing-icon .input-field {
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ion-color-medium);
+  font-size: 1.2rem;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.input-leading-icon .input-icon {
+  left: var(--spacing-sm);
+}
+
+.input-trailing-icon .input-icon {
+  right: var(--spacing-sm);
+}
+
+.input-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: var(--spacing-sm);
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--ion-color-medium);
+  cursor: pointer;
+  padding: var(--spacing-xs);
+  border-radius: var(--border-radius-sm);
+  transition: color var(--transition-normal);
+  z-index: 2;
+}
+
+.input-password-toggle:hover {
+  color: var(--ion-color-primary);
+}
+
+.input-password-toggle:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Error state */
+.input-error .input-field {
+  border-color: var(--ion-color-danger);
+  box-shadow: 0 0 0 3px rgba(var(--ion-color-danger-rgb), 0.2);
+}
+
+.input-error .input-icon {
+  color: var(--ion-color-danger);
+}
+
+/* Focused state */
+.input-focused .input-field {
+  border-color: var(--ion-color-primary);
+  box-shadow: 0 0 0 3px rgba(var(--ion-color-primary-rgb), 0.2);
+}
+
+.input-focused .input-icon {
+  color: var(--ion-color-primary);
+}
+
+/* Disabled state */
+.input-disabled .input-field {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background-color: var(--ion-color-light);
+}
+
+.input-disabled .input-icon {
+  opacity: 0.6;
+}
+
+/* Readonly state */
+.input-readonly .input-field {
+  background-color: var(--ion-color-light);
+  cursor: default;
+}
+
+/* Helper text */
+.input-helper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.input-helper-text {
+  font-size: var(--font-size-xs);
+  color: var(--ion-color-medium);
+}
+
+.input-error-text {
+  font-size: var(--font-size-xs);
+  color: var(--ion-color-danger);
+}
+
+/* Variant styles */
+.input-astrology .input-field {
+  border-color: var(--theme-tertiary);
+  background-color: var(--theme-input-bg);
+  color: var(--theme-text);
+  border-radius: var(--border-radius-lg);
+  box-shadow: 0 2px 8px rgba(74, 35, 90, 0.2);
+}
+
+.input-astrology .input-field:focus {
+  border-color: var(--theme-tertiary);
+  box-shadow: 0 0 0 3px rgba(var(--theme-tertiary-rgb), 0.3);
+}
+
+.input-astrology .input-label {
+  color: var(--theme-text);
+}
+
+.input-astrology .input-icon {
+  color: var(--theme-secondary);
+}
+
+.input-astrology.input-focused .input-icon {
+  color: var(--theme-tertiary);
+}
+
+.input-astrology.input-error .input-field {
+  border-color: var(--ion-color-danger);
+  box-shadow: 0 0 0 3px rgba(var(--ion-color-danger-rgb), 0.3);
+}
+
+.input-astrology.input-error .input-icon {
+  color: var(--ion-color-danger);
+}
+
+/* Zodiac sign variants */
+.input-zodiac-aries .input-field {
+  border-color: var(--aries-color);
+}
+
+.input-zodiac-aries .input-field:focus {
+  border-color: var(--aries-color);
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.2);
+}
+
+.input-zodiac-taurus .input-field {
+  border-color: var(--taurus-color);
+}
+
+.input-zodiac-taurus .input-field:focus {
+  border-color: var(--taurus-color);
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.2);
+}
+
+.input-zodiac-gemini .input-field {
+  border-color: var(--gemini-color);
+}
+
+.input-zodiac-gemini .input-field:focus {
+  border-color: var(--gemini-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.input-zodiac-cancer .input-field {
+  border-color: var(--cancer-color);
+}
+
+.input-zodiac-cancer .input-field:focus {
+  border-color: var(--cancer-color);
+  box-shadow: 0 0 0 3px rgba(93, 173, 226, 0.2);
+}
+
+.input-zodiac-leo .input-field {
+  border-color: var(--leo-color);
+}
+
+.input-zodiac-leo .input-field:focus {
+  border-color: var(--leo-color);
+  box-shadow: 0 0 0 3px rgba(243, 156, 18, 0.2);
+}
+
+.input-zodiac-virgo .input-field {
+  border-color: var(--virgo-color);
+}
+
+.input-zodiac-virgo .input-field:focus {
+  border-color: var(--virgo-color);
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.2);
+}
+
+.input-zodiac-libra .input-field {
+  border-color: var(--libra-color);
+}
+
+.input-zodiac-libra .input-field:focus {
+  border-color: var(--libra-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.input-zodiac-scorpio .input-field {
+  border-color: var(--scorpio-color);
+}
+
+.input-zodiac-scorpio .input-field:focus {
+  border-color: var(--scorpio-color);
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.2);
+}
+
+.input-zodiac-sagittarius .input-field {
+  border-color: var(--sagittarius-color);
+}
+
+.input-zodiac-sagittarius .input-field:focus {
+  border-color: var(--sagittarius-color);
+  box-shadow: 0 0 0 3px rgba(243, 156, 18, 0.2);
+}
+
+.input-zodiac-capricorn .input-field {
+  border-color: var(--capricorn-color);
+}
+
+.input-zodiac-capricorn .input-field:focus {
+  border-color: var(--capricorn-color);
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.2);
+}
+
+.input-zodiac-aquarius .input-field {
+  border-color: var(--aquarius-color);
+}
+
+.input-zodiac-aquarius .input-field:focus {
+  border-color: var(--aquarius-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.input-zodiac-pisces .input-field {
+  border-color: var(--pisces-color);
+}
+
+.input-zodiac-pisces .input-field:focus {
+  border-color: var(--pisces-color);
+  box-shadow: 0 0 0 3px rgba(93, 173, 226, 0.2);
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .input-field {
+    background-color: var(--ion-surface-color);
+    border-color: var(--ion-border-color);
+  }
+  
+  .input-field:disabled {
+    background-color: var(--ion-color-dark);
+  }
+  
+  .input-field:read-only {
+    background-color: var(--ion-color-dark);
+  }
+}
+
+/* Mystical theme adjustments */
+.mystical-theme .input-field {
+  background-color: var(--theme-input-bg);
+  border-color: var(--theme-border);
+  color: var(--theme-text);
+  box-shadow: 0 2px 8px rgba(74, 35, 90, 0.2);
+}
+
+.mystical-theme .input-field:focus {
+  border-color: var(--theme-tertiary);
+  box-shadow: 0 0 0 3px rgba(var(--theme-tertiary-rgb), 0.3);
+}
+
+.mystical-theme .input-label {
+  color: var(--theme-text);
+}
+
+.mystical-theme .input-icon {
+  color: var(--theme-secondary);
+}
+
+.mystical-theme .input-focused .input-icon {
+  color: var(--theme-tertiary);
+}
+
+/* Celestial theme adjustments */
+.celestial-theme .input-field {
+  background-color: var(--theme-input-bg);
+  border-color: var(--theme-border);
+  color: var(--theme-text);
+  box-shadow: 0 2px 8px rgba(108, 92, 231, 0.2);
+}
+
+.celestial-theme .input-field:focus {
+  border-color: var(--theme-tertiary);
+  box-shadow: 0 0 0 3px rgba(var(--theme-tertiary-rgb), 0.3);
+}
+
+.celestial-theme .input-label {
+  color: var(--theme-text);
+}
+
+.celestial-theme .input-icon {
+  color: var(--theme-secondary);
+}
+
+.celestial-theme .input-focused .input-icon {
+  color: var(--theme-tertiary);
+}
+
+/* Golden theme adjustments */
+.golden-theme .input-field {
+  background-color: var(--theme-input-bg);
+  border-color: var(--theme-border);
+  color: var(--theme-text);
+  box-shadow: 0 2px 8px rgba(185, 119, 14, 0.2);
+}
+
+.golden-theme .input-field:focus {
+  border-color: var(--theme-secondary);
+  box-shadow: 0 0 0 3px rgba(var(--theme-secondary-rgb), 0.3);
+}
+
+.golden-theme .input-label {
+  color: var(--theme-text);
+}
+
+.golden-theme .input-icon {
+  color: var(--theme-primary);
+}
+
+.golden-theme .input-focused .input-icon {
+  color: var(--theme-secondary);
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Astrology App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react"
+}

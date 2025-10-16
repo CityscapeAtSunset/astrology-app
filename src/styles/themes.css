@@ -1,0 +1,341 @@
+/* Theme styles for the Astrology App */
+
+/* Light Theme */
+:root {
+  --theme-background: #FFFFFF;
+  --theme-surface: #F5F3F0;
+  --theme-text: #2D3436;
+  --theme-text-secondary: #636E72;
+  --theme-border: #DFE6E9;
+  --theme-shadow: rgba(0, 0, 0, 0.1);
+  --theme-card-bg: #FFFFFF;
+  --theme-modal-bg: #FFFFFF;
+  --theme-input-bg: #FFFFFF;
+  --theme-scrollbar-track: #F5F3F0;
+  --theme-scrollbar-thumb: #636E72;
+}
+
+/* Dark Theme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --theme-background: #1A1A2E;
+    --theme-surface: #16213E;
+    --theme-text: #F5F3F0;
+    --theme-text-secondary: #B2BEC3;
+    --theme-border: #2C3E50;
+    --theme-shadow: rgba(0, 0, 0, 0.3);
+    --theme-card-bg: #16213E;
+    --theme-modal-bg: #16213E;
+    --theme-input-bg: #0F3460;
+    --theme-scrollbar-track: #16213E;
+    --theme-scrollbar-thumb: #B2BEC3;
+  }
+}
+
+/* Manual theme overrides */
+[data-theme="light"] {
+  --theme-background: #FFFFFF;
+  --theme-surface: #F5F3F0;
+  --theme-text: #2D3436;
+  --theme-text-secondary: #636E72;
+  --theme-border: #DFE6E9;
+  --theme-shadow: rgba(0, 0, 0, 0.1);
+  --theme-card-bg: #FFFFFF;
+  --theme-modal-bg: #FFFFFF;
+  --theme-input-bg: #FFFFFF;
+  --theme-scrollbar-track: #F5F3F0;
+  --theme-scrollbar-thumb: #636E72;
+}
+
+[data-theme="dark"] {
+  --theme-background: #1A1A2E;
+  --theme-surface: #16213E;
+  --theme-text: #F5F3F0;
+  --theme-text-secondary: #B2BEC3;
+  --theme-border: #2C3E50;
+  --theme-shadow: rgba(0, 0, 0, 0.3);
+  --theme-card-bg: #16213E;
+  --theme-modal-bg: #16213E;
+  --theme-input-bg: #0F3460;
+  --theme-scrollbar-track: #16213E;
+  --theme-scrollbar-thumb: #B2BEC3;
+}
+
+/* Theme-specific component styles */
+.theme-transition {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Chart theme styles */
+.chart-theme-light {
+  --chart-bg: #FFFFFF;
+  --chart-wheel-bg: #F8F7F4;
+  --chart-wheel-border: #E1D8CE;
+  --chart-wheel-grid: #E1D8CE;
+  --chart-wheel-text: #2D3436;
+  --chart-wheel-house-fill: rgba(108, 92, 231, 0.05);
+  --chart-wheel-house-border: #6C5CE7;
+}
+
+.chart-theme-dark {
+  --chart-bg: #1A1A2E;
+  --chart-wheel-bg: #16213E;
+  --chart-wheel-border: #2C3E50;
+  --chart-wheel-grid: #2C3E50;
+  --chart-wheel-text: #F5F3F0;
+  --chart-wheel-house-fill: rgba(108, 92, 231, 0.1);
+  --chart-wheel-house-border: #6C5CE7;
+}
+
+/* Zodiac sign theme colors */
+.zodiac-fire-theme {
+  --zodiac-primary: #E74C3C;
+  --zodiac-secondary: #EC7063;
+  --zodiac-light: #F1948A;
+  --zodiac-dark: #C0392B;
+}
+
+.zodiac-earth-theme {
+  --zodiac-primary: #2ECC71;
+  --zodiac-secondary: #52BE80;
+  --zodiac-light: #7DCEA0;
+  --zodiac-dark: #239B56;
+}
+
+.zodiac-air-theme {
+  --zodiac-primary: #3498DB;
+  --zodiac-secondary: #5DADE2;
+  --zodiac-light: #85C1E9;
+  --zodiac-dark: #2874A6;
+}
+
+.zodiac-water-theme {
+  --zodiac-primary: #5DADE2;
+  --zodiac-secondary: #85C1E9;
+  --zodiac-light: #AED6F1;
+  --zodiac-dark: #3498DB;
+}
+
+/* Custom theme for mystical/astrology aesthetic */
+.mystical-theme {
+  --theme-primary: #4A235A;
+  --theme-secondary: #6C3483;
+  --theme-tertiary: #9B59B6;
+  --theme-accent: #D7BDE2;
+  --theme-background: #1A1A2E;
+  --theme-surface: #16213E;
+  --theme-text: #F5F3F0;
+  --theme-text-secondary: #D7BDE2;
+  --theme-border: #4A235A;
+  --theme-shadow: rgba(74, 35, 90, 0.3);
+  --theme-card-bg: #16213E;
+  --theme-modal-bg: #1A1A2E;
+  --theme-input-bg: #2C1E3A;
+  --theme-scrollbar-track: #16213E;
+  --theme-scrollbar-thumb: #9B59B6;
+}
+
+.mystical-theme .chart-wheel {
+  --chart-wheel-bg: #1A1A2E;
+  --chart-wheel-border: #4A235A;
+  --chart-wheel-grid: #4A235A;
+  --chart-wheel-text: #F5F3F0;
+  --chart-wheel-house-fill: rgba(155, 89, 182, 0.1);
+  --chart-wheel-house-border: #9B59B6;
+}
+
+/* Celestial theme with stars and cosmic elements */
+.celestial-theme {
+  --theme-primary: #0F0F1E;
+  --theme-secondary: #1A1A2E;
+  --theme-tertiary: #6C5CE7;
+  --theme-accent: #A29BFE;
+  --theme-background: #0F0F1E;
+  --theme-surface: #1A1A2E;
+  --theme-text: #F5F3F0;
+  --theme-text-secondary: #A29BFE;
+  --theme-border: #2D3561;
+  --theme-shadow: rgba(108, 92, 231, 0.2);
+  --theme-card-bg: #1A1A2E;
+  --theme-modal-bg: #16213E;
+  --theme-input-bg: #2D3561;
+  --theme-scrollbar-track: #1A1A2E;
+  --theme-scrollbar-thumb: #6C5CE7;
+}
+
+.celestial-theme .chart-wheel {
+  --chart-wheel-bg: #0F0F1E;
+  --chart-wheel-border: #2D3561;
+  --chart-wheel-grid: #2D3561;
+  --chart-wheel-text: #F5F3F0;
+  --chart-wheel-house-fill: rgba(108, 92, 231, 0.1);
+  --chart-wheel-house-border: #6C5CE7;
+}
+
+/* Golden theme for luxury feel */
+.golden-theme {
+  --theme-primary: #B9770E;
+  --theme-secondary: #D4AC0D;
+  --theme-tertiary: #F4D03F;
+  --theme-accent: #F7DC6F;
+  --theme-background: #1A1A2E;
+  --theme-surface: #16213E;
+  --theme-text: #F5F3F0;
+  --theme-text-secondary: #F7DC6F;
+  --theme-border: #B9770E;
+  --theme-shadow: rgba(185, 119, 14, 0.3);
+  --theme-card-bg: #16213E;
+  --theme-modal-bg: #1A1A2E;
+  --theme-input-bg: #2C1E3A;
+  --theme-scrollbar-track: #16213E;
+  --theme-scrollbar-thumb: #D4AC0D;
+}
+
+.golden-theme .chart-wheel {
+  --chart-wheel-bg: #1A1A2E;
+  --chart-wheel-border: #B9770E;
+  --chart-wheel-grid: #B9770E;
+  --chart-wheel-text: #F5F3F0;
+  --chart-wheel-house-fill: rgba(212, 172, 13, 0.1);
+  --chart-wheel-house-border: #D4AC0D;
+}
+
+/* Nature-inspired theme */
+.nature-theme {
+  --theme-primary: #145A32;
+  --theme-secondary: #239B56;
+  --theme-tertiary: #52BE80;
+  --theme-accent: #7DCEA0;
+  --theme-background: #F5F3F0;
+  --theme-surface: #E8F8F5;
+  --theme-text: #145A32;
+  --theme-text-secondary: #239B56;
+  --theme-border: #A9DFBF;
+  --theme-shadow: rgba(20, 90, 50, 0.1);
+  --theme-card-bg: #FFFFFF;
+  --theme-modal-bg: #F5F3F0;
+  --theme-input-bg: #FFFFFF;
+  --theme-scrollbar-track: #E8F8F5;
+  --theme-scrollbar-thumb: #239B56;
+}
+
+.nature-theme .chart-wheel {
+  --chart-wheel-bg: #F5F3F0;
+  --chart-wheel-border: #A9DFBF;
+  --chart-wheel-grid: #A9DFBF;
+  --chart-wheel-text: #145A32;
+  --chart-wheel-house-fill: rgba(82, 190, 128, 0.1);
+  --chart-wheel-house-border: #52BE80;
+}
+
+/* Ocean-inspired theme */
+.ocean-theme {
+  --theme-primary: #0B5345;
+  --theme-secondary: #117A65;
+  --theme-tertiary: #148F77;
+  --theme-accent: #1ABC9C;
+  --theme-background: #1A1A2E;
+  --theme-surface: #0F3E3C;
+  --theme-text: #F5F3F0;
+  --theme-text-secondary: #1ABC9C;
+  --theme-border: #117A65;
+  --theme-shadow: rgba(11, 83, 69, 0.3);
+  --theme-card-bg: #0F3E3C;
+  --theme-modal-bg: #1A1A2E;
+  --theme-input-bg: #0B2E2A;
+  --theme-scrollbar-track: #0F3E3C;
+  --theme-scrollbar-thumb: #148F77;
+}
+
+.ocean-theme .chart-wheel {
+  --chart-wheel-bg: #1A1A2E;
+  --chart-wheel-border: #117A65;
+  --chart-wheel-grid: #117A65;
+  --chart-wheel-text: #F5F3F0;
+  --chart-wheel-house-fill: rgba(20, 143, 119, 0.1);
+  --chart-wheel-house-border: #148F77;
+}
+
+/* High contrast theme for accessibility */
+.high-contrast-theme {
+  --theme-primary: #000000;
+  --theme-secondary: #FFFFFF;
+  --theme-tertiary: #FFFF00;
+  --theme-accent: #00FFFF;
+  --theme-background: #FFFFFF;
+  --theme-surface: #FFFFFF;
+  --theme-text: #000000;
+  --theme-text-secondary: #333333;
+  --theme-border: #000000;
+  --theme-shadow: rgba(0, 0, 0, 0.5);
+  --theme-card-bg: #FFFFFF;
+  --theme-modal-bg: #FFFFFF;
+  --theme-input-bg: #FFFFFF;
+  --theme-scrollbar-track: #FFFFFF;
+  --theme-scrollbar-thumb: #000000;
+}
+
+.high-contrast-theme .chart-wheel {
+  --chart-wheel-bg: #FFFFFF;
+  --chart-wheel-border: #000000;
+  --chart-wheel-grid: #000000;
+  --chart-wheel-text: #000000;
+  --chart-wheel-house-fill: rgba(0, 0, 0, 0.1);
+  --chart-wheel-house-border: #000000;
+}
+
+/* Theme application utilities */
+.apply-theme {
+  background-color: var(--theme-background);
+  color: var(--theme-text);
+  border-color: var(--theme-border);
+}
+
+.apply-theme-surface {
+  background-color: var(--theme-surface);
+}
+
+.apply-theme-card {
+  background-color: var(--theme-card-bg);
+  box-shadow: 0 2px 4px var(--theme-shadow);
+}
+
+.apply-theme-modal {
+  background-color: var(--theme-modal-bg);
+}
+
+.apply-theme-input {
+  background-color: var(--theme-input-bg);
+  color: var(--theme-text);
+  border-color: var(--theme-border);
+}
+
+.apply-theme-scrollbar {
+  scrollbar-color: var(--theme-scrollbar-thumb) var(--theme-scrollbar-track);
+}
+
+.apply-theme-text-secondary {
+  color: var(--theme-text-secondary);
+}
+
+/* Theme switching animation */
+.theme-switch-animation * {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .chart-wheel {
+    background: white !important;
+    border: 1px solid black !important;
+  }
+}

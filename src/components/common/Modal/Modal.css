@@ -1,0 +1,348 @@
+/* Modal component styles for the Astrology App */
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-index-modal-backdrop);
+  padding: var(--spacing-md);
+  overflow-y: auto;
+}
+
+.modal-content {
+  background-color: var(--ion-surface-color);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Size variants */
+.modal-sm {
+  width: 100%;
+  max-width: 400px;
+}
+
+.modal-md {
+  width: 100%;
+  max-width: 600px;
+}
+
+.modal-lg {
+  width: 100%;
+  max-width: 800px;
+}
+
+.modal-xl {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.modal-fullscreen {
+  width: 100vw;
+  height: 100vh;
+  max-width: 100vw;
+  max-height: 100vh;
+  border-radius: 0;
+}
+
+/* Modal header */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-lg);
+  border-bottom: 1px solid var(--ion-border-color);
+  background-color: var(--ion-surface-color);
+}
+
+.modal-title {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--ion-text-color);
+  margin: 0;
+  flex: 1;
+}
+
+.modal-close-button {
+  background: none;
+  border: none;
+  color: var(--ion-color-medium);
+  cursor: pointer;
+  padding: var(--spacing-xs);
+  border-radius: var(--border-radius-sm);
+  transition: all var(--transition-normal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+}
+
+.modal-close-button:hover {
+  background-color: var(--ion-color-light);
+  color: var(--ion-color-dark);
+}
+
+.modal-close-icon {
+  font-size: 1.5rem;
+}
+
+/* Modal body */
+.modal-body {
+  padding: var(--spacing-lg);
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Modal footer (if needed) */
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-lg);
+  border-top: 1px solid var(--ion-border-color);
+  background-color: var(--ion-surface-color);
+}
+
+/* Mystical theme adjustments */
+.mystical-theme .modal-backdrop {
+  background-color: rgba(26, 26, 46, 0.8);
+}
+
+.mystical-theme .modal-content {
+  background-color: var(--theme-modal-bg);
+  border: 1px solid var(--theme-border);
+  box-shadow: 0 10px 30px rgba(74, 35, 90, 0.5);
+}
+
+.mystical-theme .modal-header {
+  background-color: var(--theme-surface);
+  border-bottom-color: var(--theme-border);
+}
+
+.mystical-theme .modal-title {
+  color: var(--theme-text);
+}
+
+.mystical-theme .modal-close-button {
+  color: var(--theme-text-secondary);
+}
+
+.mystical-theme .modal-close-button:hover {
+  background-color: var(--theme-tertiary);
+  color: var(--theme-background);
+}
+
+.mystical-theme .modal-body {
+  background-color: var(--theme-modal-bg);
+}
+
+.mystical-theme .modal-footer {
+  background-color: var(--theme-surface);
+  border-top-color: var(--theme-border);
+}
+
+/* Celestial theme adjustments */
+.celestial-theme .modal-backdrop {
+  background-color: rgba(15, 15, 30, 0.8);
+}
+
+.celestial-theme .modal-content {
+  background-color: var(--theme-modal-bg);
+  border: 1px solid var(--theme-border);
+  box-shadow: 0 10px 30px rgba(108, 92, 231, 0.5);
+}
+
+.celestial-theme .modal-header {
+  background-color: var(--theme-surface);
+  border-bottom-color: var(--theme-border);
+}
+
+.celestial-theme .modal-title {
+  color: var(--theme-text);
+}
+
+.celestial-theme .modal-close-button {
+  color: var(--theme-text-secondary);
+}
+
+.celestial-theme .modal-close-button:hover {
+  background-color: var(--theme-tertiary);
+  color: var(--theme-background);
+}
+
+.celestial-theme .modal-body {
+  background-color: var(--theme-modal-bg);
+}
+
+.celestial-theme .modal-footer {
+  background-color: var(--theme-surface);
+  border-top-color: var(--theme-border);
+}
+
+/* Golden theme adjustments */
+.golden-theme .modal-backdrop {
+  background-color: rgba(26, 26, 46, 0.8);
+}
+
+.golden-theme .modal-content {
+  background-color: var(--theme-modal-bg);
+  border: 1px solid var(--theme-border);
+  box-shadow: 0 10px 30px rgba(185, 119, 14, 0.5);
+}
+
+.golden-theme .modal-header {
+  background-color: var(--theme-surface);
+  border-bottom-color: var(--theme-border);
+}
+
+.golden-theme .modal-title {
+  color: var(--theme-text);
+}
+
+.golden-theme .modal-close-button {
+  color: var(--theme-text-secondary);
+}
+
+.golden-theme .modal-close-button:hover {
+  background-color: var(--theme-secondary);
+  color: var(--theme-background);
+}
+
+.golden-theme .modal-body {
+  background-color: var(--theme-modal-bg);
+}
+
+.golden-theme .modal-footer {
+  background-color: var(--theme-surface);
+  border-top-color: var(--theme-border);
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .modal-backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+  
+  .modal-content {
+    background-color: var(--ion-surface-color);
+    border: 1px solid var(--ion-border-color);
+  }
+  
+  .modal-header {
+    background-color: var(--ion-surface-color);
+    border-bottom-color: var(--ion-border-color);
+  }
+  
+  .modal-title {
+    color: var(--ion-text-color);
+  }
+  
+  .modal-close-button {
+    color: var(--ion-color-medium);
+  }
+  
+  .modal-close-button:hover {
+    background-color: var(--ion-color-light);
+    color: var(--ion-text-color);
+  }
+  
+  .modal-body {
+    background-color: var(--ion-surface-color);
+  }
+  
+  .modal-footer {
+    background-color: var(--ion-surface-color);
+    border-top-color: var(--ion-border-color);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .modal-backdrop {
+    padding: var(--spacing-sm);
+  }
+  
+  .modal-content {
+    max-width: 100vw;
+    max-height: 100vh;
+    border-radius: var(--border-radius-lg) var(--border-radius-lg) 0 0;
+    margin-top: auto;
+    margin-bottom: 0;
+  }
+  
+  .modal-header {
+    padding: var(--spacing-md);
+  }
+  
+  .modal-title {
+    font-size: var(--font-size-lg);
+  }
+  
+  .modal-body {
+    padding: var(--spacing-md);
+  }
+  
+  .modal-footer {
+    padding: var(--spacing-md);
+  }
+}
+
+/* Animation for slide up from bottom on mobile */
+@media (max-width: 768px) {
+  .modal-content {
+    transform-origin: bottom center;
+  }
+}
+
+/* Focus trap for accessibility */
+.modal-content:focus-visible {
+  outline: 2px solid var(--ion-color-primary);
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling for modal body */
+.modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal-body::-webkit-scrollbar-track {
+  background: var(--ion-color-light);
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+  background: var(--ion-color-medium);
+  border-radius: 3px;
+}
+
+.modal-body::-webkit-scrollbar-thumb:hover {
+  background: var(--ion-color-dark);
+}
+
+/* Dark mode scrollbar adjustments */
+@media (prefers-color-scheme: dark) {
+  .modal-body::-webkit-scrollbar-track {
+    background: var(--ion-color-dark);
+  }
+  
+  .modal-body::-webkit-scrollbar-thumb {
+    background: var(--ion-color-medium-shade);
+  }
+  
+  .modal-body::-webkit-scrollbar-thumb:hover {
+    background: var(--ion-color-medium-tint);
+  }
+}
